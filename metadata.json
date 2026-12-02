@@ -1,0 +1,6 @@
+{
+  "name": "E-Rapor Kesetaraan Paket A — UPTD SPNF SKB Kab. Gianyar",
+  "description": "Sistem Informasi E-Rapor Pendidikan Kesetaraan Paket A berbasis Kurikulum Merdeka Tahun 2026 untuk UPTD SPNF SKB Kabupaten Gianyar dengan integrasi Google Sheets dan Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
